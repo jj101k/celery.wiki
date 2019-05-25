@@ -37,3 +37,14 @@ For the provided test file, all-in time in CPU:
 
 That's about 2x-3x faster once PHP is up, although you may not notice a 6ms
 difference outside of high-frequency requests.
+
+## Caveats
+
+If you're starting PHP from scratch each time, that in itself adds about 70ms.
+In general that shouldn't apply to daemon-based environments like `php-fpm`.
+
+This won't do anything to mitigate loading costs of any other files you may
+have: you need to manage that yourself.
+
+If your process isn't otherwise only costing a few tens of milliseconds, you're
+not going to see much noticeable benefit.
