@@ -1,4 +1,4 @@
-If you're thinking "milliseconds? That's basically zero time" then you've come to the wrong place. The milliseconds add up, particularly in terms of CPU time, but it only takes 25 lots of 40ms to reach 1s.
+If you're thinking "milliseconds? That's basically zero time" then you've come to the wrong place. The milliseconds add up, particularly in terms of CPU time: it only takes 25 lots of 40ms to reach 1s.
 
 Most of the time, actual code runtime is in the microseconds for work that isn't massive. If you have a 1GHz CPU (discussion of clock/instruction time aside) you can do 1 billion things every second - the smallest operation gets done in 1ns (one nanosecond). By the time you're up to 1us (one microsecond) you've been able to do 1,000 things, and at 1ms you've done 1,000,000 things. Or you would have if not waiting for everything else - RAM, non-volatile storage, network, library code.
 
